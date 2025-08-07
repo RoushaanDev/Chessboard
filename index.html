@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chessboard by Roushaan</title>
+    <style>
+        body {
+            background-color: #f8f0dc;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            color: #333;
+            text-shadow: 1px 1px 2px #aaa;
+        }
+
+        .chessboard {
+            display: inline-block;
+            border: 8px solid #333;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        td {
+            width: 80px;
+            height: 80px;
+            text-align: center;
+            vertical-align: middle;
+            transition: transform 0.2s ease;
+        }
+
+        td:hover img {
+            transform: scale(1.1);
+        }
+
+        .white {
+            background-color: #f0d9b5;
+        }
+
+        .black {
+            background-color: #b58863;
+        }
+
+        .chess-img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        @media (max-width: 700px) {
+            td {
+                width: 70px;
+                height: 70px;
+            }
+
+            .chess-img {
+                width: 40px;
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>♟️ Chessboard by Roushaan ♟️</h1>
+
+    <div class="chessboard">
+        <table>
+            <!-- Row 1 -->
+            <tr>
+                <td class="white"><img src="images/blackchess.png" alt="Rook" class="chess-img"></td>
+                <td class="black"><img src="images/blackknight.png" alt="Knight" class="chess-img"></td>
+                <td class="white"><img src="images/blackbishop.png" alt="Bishop" class="chess-img"></td>
+                <td class="black"><img src="images/blackking.png" alt="King" class="chess-img"></td>
+                <td class="white"><img src="images/blackqueen.png" alt="Queen" class="chess-img"></td>
+                <td class="black"><img src="images/blackbishop.png" alt="Bishop" class="chess-img"></td>
+                <td class="white"><img src="images/blackknight.png" alt="Knight" class="chess-img"></td>
+                <td class="black"><img src="images/blackchess.png" alt="Rook" class="chess-img"></td>
+            </tr>
+            <!-- Row 2 -->
+            <tr>
+                <td class="black"><img src="images/blackpawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="white"><img src="images/blackpawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="black"><img src="images/blackpawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="white"><img src="images/blackpawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="black"><img src="images/blackpawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="white"><img src="images/blackpawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="black"><img src="images/blackpawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="white"><img src="images/blackpawn.png" alt="Pawn" class="chess-img"></td>
+            </tr>
+            <!-- Rows 3-6 Empty -->
+            <tr>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+            </tr>
+            <tr>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+            </tr>
+            <tr>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+            </tr>
+            <tr>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+                <td class="black"></td>
+                <td class="white"></td>
+            </tr>
+            <!-- Row 7 -->
+            <tr>
+                <td class="white"><img src="images/whitepawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="black"><img src="images/whitepawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="white"><img src="images/whitepawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="black"><img src="images/whitepawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="white"><img src="images/whitepawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="black"><img src="images/whitepawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="white"><img src="images/whitepawn.png" alt="Pawn" class="chess-img"></td>
+                <td class="black"><img src="images/whitepawn.png" alt="Pawn" class="chess-img"></td>
+            </tr>
+            <!-- Row 8 -->
+            <tr>
+                <td class="black"><img src="images/whitechess.png" alt="Rook" class="chess-img"></td>
+                <td class="white"><img src="images/whiteknight.png" alt="Knight" class="chess-img"></td>
+                <td class="black"><img src="images/whitebishop.png" alt="Bishop" class="chess-img"></td>
+                <td class="white"><img src="images/whitequeen.png" alt="Queen" class="chess-img"></td>
+                <td class="black"><img src="images/whiteking.png" alt="King" class="chess-img"></td>
+                <td class="white"><img src="images/whitebishop.png" alt="Bishop" class="chess-img"></td>
+                <td class="black"><img src="images/whiteknight.png" alt="Knight" class="chess-img"></td>
+                <td class="white"><img src="images/whitechess.png" alt="Chess" class="chess-img"></td>
